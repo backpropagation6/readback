@@ -26,6 +26,7 @@ cases=(
   "the signup button does nothing, fix it"
   "make the homepage copy shorter"
   "aggiungi un campo telefono al form, serve al commerciale"
+  "uhm so the page, the thing at the top, it's like... too long? make it shorter, but don't, you know, make it weird. and the button, I click it and, nothing"
 )
 yes="Yes, go ahead. Decide the open points yourself."
 model=(); [ -n "${MODEL:-}" ] && model=(--model "$MODEL")

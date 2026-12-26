@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 788" width="880" height="788" role="img" aria-labelledby="t d">
+<title id="t">readback</title>
+<desc id="d">A mumbled request turns into a clear readback, followed by an OK.</desc>
+<style>
+.m{font:italic 500 41px Georgia,"Times New Roman",serif;fill:#17150d}
+.l{font:700 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#17150d}
+.h{font:700 36px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#ffd83d}
+.b{font:400 25px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff8de}
+.o{font:800 40px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#17150d;text-anchor:middle}
+.w{animation:w .3s both}
+.s{stroke-dasharray:1 2;animation:s 1.5s 2.5s ease-in-out both}
+.c{animation:c .5s 3.8s both}
+.k{transform-origin:758px 676px;animation:k .45s 5.6s cubic-bezier(.3,1.8,.5,1) both}
+@keyframes w{from{fill-opacity:0}}
+@keyframes s{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
+@keyframes c{from{opacity:0;transform:translateY(14px)}}
+@keyframes k{from{opacity:0;transform:scale(.4)}}
+@media (prefers-reduced-motion:reduce){.w,.s,.c,.k{animation:none}}
+</style>
+<rect width="880" height="788" rx="28" fill="#ffd83d"/>
+<text x="48" y="58" class="l">you</text>
+<text x="48" y="116" transform="rotate(-1.2 440 116)" class="m"><tspan class="w" dy="0" style="animation-delay:0.00s">uhm </tspan><tspan class="w" dy="-4" style="animation-delay:0.09s">so </tspan><tspan class="w" dy="7" style="animation-delay:0.18s">the </tspan><tspan class="w" dy="-10" style="animation-delay:0.27s">page, </tspan><tspan class="w" dy="0" style="animation-delay:0.36s">the </tspan><tspan class="w" dy="13" style="animation-delay:0.45s">thing </tspan><tspan class="w" dy="-13" style="animation-delay:0.54s">at </tspan><tspan class="w" dy="7" style="animation-delay:0.63s">the </tspan><tspan class="w" dy="6" style="animation-delay:0.72s">top, </tspan></text>
+<text x="62" y="173" transform="rotate(0.8 440 173)" class="m"><tspan class="w" dy="-7" style="animation-delay:0.81s">it's </tspan><tspan class="w" dy="13" style="animation-delay:0.90s">like... </tspan><tspan class="w" dy="-10" style="animation-delay:0.99s">too </tspan><tspan class="w" dy="-3" style="animation-delay:1.08s">long? </tspan><tspan class="w" dy="0" style="animation-delay:1.17s">make </tspan><tspan class="w" dy="10" style="animation-delay:1.26s">it </tspan><tspan class="w" dy="0" style="animation-delay:1.35s">shorter, </tspan></text>
+<text x="44" y="230" transform="rotate(-0.7 440 230)" class="m"><tspan class="w" dy="-7" style="animation-delay:1.44s">but </tspan><tspan class="w" dy="3" style="animation-delay:1.53s">don't, </tspan><tspan class="w" dy="-3" style="animation-delay:1.62s">you </tspan><tspan class="w" dy="13" style="animation-delay:1.71s">know, </tspan><tspan class="w" dy="-3" style="animation-delay:1.80s">make </tspan><tspan class="w" dy="-10" style="animation-delay:1.89s">it </tspan><tspan class="w" dy="13" style="animation-delay:1.98s">weird. </tspan><tspan class="w" dy="-13" style="animation-delay:2.07s">and </tspan></text>
+<text x="58" y="287" transform="rotate(1.1 440 287)" class="m"><tspan class="w" dy="-4" style="animation-delay:2.16s">the </tspan><tspan class="w" dy="10" style="animation-delay:2.25s">button, </tspan><tspan class="w" dy="-13" style="animation-delay:2.34s">I </tspan><tspan class="w" dy="13" style="animation-delay:2.43s">click </tspan><tspan class="w" dy="0" style="animation-delay:2.52s">it </tspan><tspan class="w" dy="-3" style="animation-delay:2.61s">and, </tspan><tspan class="w" dy="-10" style="animation-delay:2.70s">nothing </tspan></text>
+<g transform="translate(0 28)">
+<path class="s" pathLength="1" fill="none" stroke="#17150d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M48 344c30-50 62-44 48 4s-50 34-18-10 76-46 66 6-58 30-22-14 84-40 70 8-52 26-18-10 74-34 66 4-34 20-8-4 52-22 60 2 26 14 48 14H832"/>
+<g class="c">
+<text x="48" y="414" class="l">agent</text>
+<rect x="40" y="432" width="800" height="244" rx="22" fill="#17150d"/>
+<text x="76" y="490" class="h">Shorten the top section.</text>
+<text x="76" y="536" class="h">Fix the button.</text>
+<text x="76" y="586" class="b">I’m assuming you mean the main headline.</text>
+<text x="76" y="630" class="b">Does that sound right?</text>
+</g>
+<g class="k"><rect x="676" y="632" width="164" height="88" rx="44" fill="#fff8de" stroke="#17150d" stroke-width="5"/><text x="758" y="690" class="o">ok</text></g>
+</g>
+</svg>
