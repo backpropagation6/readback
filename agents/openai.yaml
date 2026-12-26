@@ -1,0 +1,6 @@
+interface:
+  display_name: "Readback"
+  short_description: "Say back the goal before starting work"
+  default_prompt: "Use $readback to tell me what you understood before you start."
+policy:
+  allow_implicit_invocation: false
